@@ -1,2 +1,3 @@
 # tridesk
-Support ticket API with AI-powered triage, built with FastAPI and PostgreSQL
+Support ticket API with AI-powered triage
+built with FastAPI and PostgreSQL
